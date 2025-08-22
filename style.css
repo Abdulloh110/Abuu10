@@ -1,0 +1,132 @@
+*{
+    margin: 0;
+    padding: auto 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+body {
+  background: black;
+  font-family: Arial, Helvetica, sans-serif;
+  color: black;
+}
+
+.header {
+  width: 100%;
+  background: #0d0d1a;
+  border-bottom: 2px solid yellow;
+  padding: 10px 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header__select {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.header__select select {
+  background: #1a1a2e;
+  color: #fff;
+  border: 1px solid #444;
+  border-radius: 8px;
+  padding: 6px 12px;
+}
+
+.header__select select:focus {
+  border-color: #7d5fff;
+  box-shadow: 0 0 5px #7d5fff;
+}
+.header__select .list li {
+  color: #fff;
+  cursor: pointer;
+}
+
+.header__select .list li:hover {
+  color: #7d5fff;
+}
+
+.header__btn {
+  text-decoration: none;
+  background: #b399ff;
+  padding: 6px 18px;
+  border-radius: 8px;
+  color: #000;
+  font-weight: bold;
+}
+
+.header__btn:hover {
+  background: #7d5fff;
+  color: #fff;
+}
+.content{
+  display: flex;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.hero-card {
+  background: #1a1a2e;
+  padding: 20px;
+  border-radius: 15px;
+  width: 300px;
+  height: auto;
+}
+
+.hero-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 15px rgba(125, 95, 255, 0.6);
+}
+
+.hero-card img {
+  height: 220px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.hero-card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.hero-card p {
+  font-size: 14px;
+  color: #ccc;
+}
+
+.footer {
+  background: #0d0d1a;
+  text-align: center;
+  padding: 30px 20px;
+  border-top: 2px solid yellow;
+  display: flex;
+  margin-top: 50px;
+  gap: 30px;
+}
+
+.footer p {
+  margin-bottom: 15px;
+  color: #ccc;
+}
+
+.footer  {
+  margin: 0 10px;
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer a:hover {
+  color: white;
+  background: white;
+}
